@@ -20,7 +20,7 @@ This project implements a Convolutional Neural Network (CNN) to detect and class
 
 ## 📂 Dataset
 
-PlantVillage Dataset (available on Kaggle)
+PlantVillage Dataset (https://www.kaggle.com/datasets/emmarex/plantdisease)
 
 ## ▶️ How to Run
 
